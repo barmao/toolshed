@@ -1,0 +1,9 @@
+[
+  { "name": "zellij", "url": "https://zellij.dev", "blurb": "A terminal workspace with panes and layouts you'll actually keep using.", "tag": "cli", "found": "a meetup lightning talk", "date": "2026-07-08" },
+  { "name": "ripgrep (rg)", "url": "https://github.com/BurntSushi/ripgrep", "blurb": "grep, but so fast it changes how you search a codebase.", "tag": "cli", "found": "watching someone pair-program", "date": "2026-06-15" },
+  { "name": "bat", "url": "https://github.com/sharkdp/bat", "blurb": "cat with syntax highlighting, line numbers, and git gutters.", "tag": "cli", "found": "a dotfiles repo on GitHub", "date": "2026-06-02" },
+  { "name": "mise", "url": "https://mise.jdx.dev", "blurb": "One tool to pin every language + tool version per project.", "tag": "devex", "found": "building in public on X", "date": "2026-05-20" },
+  { "name": "atuin", "url": "https://atuin.sh", "blurb": "Shell history that's searchable, synced, and actually magical.", "tag": "cli", "found": "the Hacker News front page", "date": "2026-04-28" },
+  { "name": "Caddy", "url": "https://caddyserver.com", "blurb": "A web server that does automatic HTTPS with two lines of config.", "tag": "networking", "found": "a hackathon teammate", "date": "2026-03-30" },
+  { "name": "difftastic", "url": "https://difftastic.wilfred.me.uk", "blurb": "A diff that understands syntax, so it shows what actually changed.", "tag": "cli", "found": "a conference hallway chat", "date": "2026-02-11" }
+]

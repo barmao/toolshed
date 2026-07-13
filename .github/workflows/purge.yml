@@ -1,0 +1,16 @@
+name: purge-cdn
+# On every change to tools.json, purge the jsDelivr cache so bkb.sh/tools shows
+# the new tool within a minute — no manual purge, no blog rebuild.
+on:
+  push:
+    branches: [main]
+    paths: ["tools.json"]
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge jsDelivr
+        run: |
+          curl -sS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/tools.json" -o /tmp/p.json
+          cat /tmp/p.json | head -c 300; echo
+          echo "purged."
